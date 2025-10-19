@@ -1,0 +1,9 @@
+Cloud Service Models:
+IaaS (Infrastructure as a Service) - Provides virtualized hardware resources.
+PaaS (Platform as a Service) - Offers a platform for developers to build and deploy apps.
+SaaS (Software as a Service) - Delivers software applications over the internet.
+
+Cloud Deployment Models:
+Public Cloud - Services are available to everyone over the internet.
+Private Cloud - Used by a single organization for more control and security.
+Hybrid Cloud - Combines public and private cloud features for flexibility.
